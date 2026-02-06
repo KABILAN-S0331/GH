@@ -13,12 +13,12 @@ import {
 // Quick response buttons with associated sign videos
 const QUICK_RESPONSES = {
     questions: [
-        { id: 1, text: '❓ Where is the pain?', phrase: 'Where is the pain?' },
+        { id: 1, text: '❓ What is your problem?', phrase: 'What is your problem?' },
         { id: 2, text: '❓ Can you breathe?', phrase: 'Can you breathe?' },
         { id: 3, text: '❓ Are you bleeding?', phrase: 'Are you bleeding?' },
         { id: 4, text: '❓ Is the pain severe?', phrase: 'Is the pain severe?' },
         { id: 5, text: '❓ Do you have fever?', phrase: 'Do you have fever?' },
-        { id: 6, text: '❓ Show me the wound', phrase: 'Show me the wound' }
+        { id: 6, text: '❓ how can i help you', phrase: ' how can i help you?' }
     ],
     instructions: [
         { id: 7, text: '📢 Help is coming', phrase: 'Help is coming' },
